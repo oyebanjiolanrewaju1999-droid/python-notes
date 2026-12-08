@@ -1,0 +1,11 @@
+# Using pytest
+
+## Install
+pip install pytest
+
+## Write a test
+def test_addiction():
+  assert 1 + 1 == 2
+
+## Run
+python -m pytest -v
